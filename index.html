@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta author="Joyce, Yngrid e Wania">
+    <title>Blue Horizon Viagens</title>
+    <link rel="shortcut icon" href="img/favicon_blue_horizon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="nav_logo">
+                <img src="img/logo-blue_horizon.png" alt="logo da empresa">
+            </div>
+            <span class="burger" id="burger" onclick="click_menu()"><svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                    viewBox="0 0 24 24" width="24px" fill="#ffffff">
+                    <path d="M0 0h24v24H0V0z" fill="none" />
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+                </svg></span>
+            <div class="burger_menu">
+                <div class="nav_menu">
+                    <ul class="ul_menu">
+                        <li><a href="#pacotes"><img src="img/icon_mala_pacotes.png" alt="icon de mala">Pacotes</a></li>
+                        <li><a href="#passagens"><img src="img/icon_aviao_passagens.png"
+                                    alt="icon de avião decolando">Passagens</a></li>
+                        <li><a href="#hospedagens"><img src="img/icon_cama_hospedagens.png"
+                                    alt="icon de cama">Hospedagens</a></li>
+                        <li><a href="/pagamento.html"><img src="img/login-icon.webp" alt="icon de contato"
+                                    id="login-icon">Entre e compre</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section id="banner">
+        <img src="img/banner-blue_horizon.png" alt="banner do site" id="img_banner">
+    </section>
+    <section id="empresa">
+        <h1>Blue Horizon Viagens</h1>
+        <p>Viajar é mais do que conhecer lugares, é viver experiências inesquecíveis! Na Blue Horizon Viagens, estamos
+            aqui para tornar cada momento da sua jornada especial. Seja uma viagem dos sonhos para praias paradisíacas,
+            uma aventura cultural inesquecível ou uma escapada relaxante, cuidamos de cada detalhe para que sua única
+            preocupação seja aproveitar ao máximo.</p>
+        <p>Com pacotes personalizados, suporte especializado e as melhores opções de passagens e hospedagens, garantimos
+            que sua experiência seja incrível do início ao fim.</p>
+        <p>Deixe a Blue Horizon levar você até o seu próximo destino!</p>
+    </section>
+    <section class="pacotes" id="pacotes">
+        <div class="content_pacotes">
+            <div class="text_pacotes">
+                <h1>Pacotes</h1>
+                <p>Uma seleção de pacotes especiais para suas próximas viagens!</p> <br>
+                <img src="img/flat_summer_01.png" alt="ilustração de uma menina com sua boia" id="icon_pacotes">
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <img src="img/rio_de_janeiro.jpg" alt="Vista de cima do Rio de Janeiro">
+                    <div class="cardizinho">
+                        <p class="text_cardizinho">Pacote</p>
+                    </div>
+                    <p class="text_card">Rio de Janeiro</p>
+                    <p class="text_card">7 dias</p>
+                    <br>
+                    <p class="text_card">R$ 999</p>
+                </div>
+                <div class="card">
+                    <img src="img/fernando_de_noronha.jpg" alt="">
+                    <div class="cardizinho">
+                        <p class="text_cardizinho">Pacote</p>
+                    </div>
+                    <p class="text_card">Fernando de Noronha</p>
+                    <p class="text_card">5 dias</p>
+                    <br>
+                    <p class="text_card">R$ 3.999</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="passagens" id="passagens">
+        <div class="content_passagens">
+            <div class="text_passagens">
+                <h1>Passagens</h1>
+                <p>Viaje com os melhores preços!</p>
+                <img src="img/flat_summer_02.png" alt="ilustração de uma menina com sua boia" id="icon_passagens">
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <img src="img/joao_pessoa.jpg" alt="">
+                    <div class="text_card">
+                        <p>João Pessoa</p>
+                        <p><span>Saindo de Brasília dia 31/01</span></p>
+                        <br>
+                        <p><span>Ida e Volta</span></p>
+                        <p>R$ 1.750</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/ouro_preto.jpg" alt="">
+                    <div class="text_card">
+                        <p>Ouro Preto</p>
+                        <p><span>Saindo de Brasília dia 31/01</span></p>
+                        <br>
+                        <p><span>Ida e Volta</span></p>
+                        <p>R$ 890</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="hospedagens" id="hospedagens">
+        <div class="content_hospedagens">
+            <div class="text_hospedagens">
+                <h1>Hospedagens</h1>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <img src="img/hotel-rio_de_janeiro.jpg" alt="imagem ilustrativa hotel atlantico prime">
+                    <div class="text_card">
+                        <p>Rio de Janeiro</p>
+                        <p><span>Hotel Atlantico Prime</span></p>
+                        <br>
+                        <p><span>Diárias a partir de</span></p>
+                        <p>R$ 190</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/hotel-ouro_preto.jpg" alt="imagem ilustrativa pousada vila catarina">
+                    <div class="text_card">
+                        <p>Ouro Preto</p>
+                        <p><span>Pousada Vila Catarina</span></p>
+                        <br>
+                        <p><span>Diárias a partir de</span></p>
+                        <p>R$ 230</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/hotel-joão_pessoa.jpg" alt="imagem ilustrativa hardman praia hotel">
+                    <div class="text_card">
+                        <p>João Pessoa</p>
+                        <p><span>Hardman Praia Hotel</span></p>
+                        <br>
+                        <p><span>Diárias a partir de</span></p>
+                        <p>R$ 625</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="img/hotel-fernando_de_noronha.jpg" alt="imagem ilustrativa ecocharme pousada do marcilio">
+                    <div class="text_card">
+                        <p>Fernando de Noronha</p>
+                        <p><span>Ecocharme Pousada do Marcilio</span></p>
+                        <br>
+                        <p><span>Diárias a partir de</span></p>
+                        <p>R$ 1.050</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Desenvolvido por JYWay. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

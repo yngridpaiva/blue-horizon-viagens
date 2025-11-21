@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0">
+    <title>Blue Horizon Viagens</title>
+    <link rel="shortcut icon" href="img/favicon_blue_horizon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media_query.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div id="nav_logo">
+                <img src="img/logo-blue_horizon.png" alt="logo da empresa">
+            </div>
+            <span class="burger" id="burger" onclick="click_menu()"><svg xmlns="http://www.w3.org/2000/svg" height="24px"
+                    viewBox="0 0 24 24" width="24px" fill="#ffffff">
+                    <path d="M0 0h24v24H0V0z" fill="none" />
+                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z" />
+                </svg></span>
+            <div class="burger_menu">
+                <div class="nav_menu">
+                    <ul class="ul_menu">
+                        <li><a href="/index.html#pacotes"><img src="img/icon_mala_pacotes.png" alt="icon de mala">Pacotes</a></li>
+                        <li><a href="/index.html#passagens"><img src="img/icon_aviao_passagens.png"
+                                    alt="icon de avião decolando">Passagens</a></li>
+                        <li><a href="/index.html#hospedagens"><img src="img/icon_cama_hospedagens.png"
+                                    alt="icon de cama">Hospedagens</a></li>
+                        <li><a href="#nav_logo"><img src="img/login-icon.webp" alt="icon de contato"
+                                    id="login-icon">Entre e compre</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="content_pag_e_log">
+        <!-- Seção formulário de compra -->
+        <section id="pagamento">
+            <div class="card_pagamento">
+                <h2>Formulário de Compra</h2>
+                <form action="" method="post">
+                    <label for="pacote" class="text_pgmto">Escolha seu pacote:</label>
+                    <select name="pacote" id="pacote">
+                        <option value="p1">Rio de Janeiro - RJ</option>
+                        <option value="p2">Ouro Preto - MG</option>
+                        <option value="p3">João Pessoa - PB</option>
+                        <option value="p4">Fernando de Noronha - PE</option>
+                    </select>
+                    <hr>
+                    <label for="quantidade" class="text_pgmto">Quantidade de pessoas:</label>
+                    <select name="qtdpessoas" id="qtdpessoas">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                    </select>
+                    <hr>
+                    <!-- Seção forma de pagamento -->
+                    <h3>Escolha a forma de pagamento:</h3>
+                    <input type="radio" name="tipopgto" id="credito" value="cred" />
+                    <label for="credito" class="text_pgmto">Crédito, selecione a quantidade de parcelas:</label>
+                    <select name="parcela" id="parcela">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select> <br>
+                    <input type="radio" name="tipopgto" id="boleto" value="boleto" />
+                    <label for="boleto" class="text_pgmto">Boleto (5% de desconto)</label><br>
+                    <input type="radio" name="tipopgto" id="pix" value="pix" />
+                    <label for="pix" class="text_pgmto">Pix (10% de desconto)</label>
+                    <div class="botoes-grp">
+                        <input type="button" class="confirma" value="Confirmar" onclick="calcsubtotal(), calctotal()" />
+                        <input type="reset" class="cancela" id="reset" value="Cancelar" onclick="apagar()">
+                    </div>
+                </form>
+                <div class="resumopgto" hidden="true" onclick="calcsubtotal(), calctotal()">
+                    <hr>
+                    <p id="txtsbtotal"></p><br>
+                    <p id="subtotal"></p><br>
+                    <p id="tppgto"></p><br>
+                    <p id="total"></p><br>
+                    <hr>
+                </div>
+            </div>
+            <!-- Seção login -->
+            <div class="card_login">
+                <h2>Crie seu login / Faça login:</h2>
+                <label for="usuario" class="text_login">Usuário:</label><br>
+                <input type="text" id="usuario" name="usuario" placeholder="Seu e-mail">
+                <label for="senha" class="text_login">Senha:</label>
+                <input type="password" id="senha" name="senha" placeholder="Somente números">
+                <div class="botoes-grp">
+                    <button type="button" class="confirma">Entre/Cadastre-se</button>
+                    <button type="reset" class="cancela">Cancelar</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2025 Desenvolvido por JYWay. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
